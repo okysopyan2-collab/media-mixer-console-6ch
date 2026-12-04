@@ -1,0 +1,10 @@
+{
+  "name": "6-CH Media Mixer Console",
+  "short_name": "Mixer Console",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#141210",
+  "theme_color": "#1e1c1a",
+  "orientation": "landscape",
+  "icons": []
+}
